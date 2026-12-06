@@ -1,0 +1,73 @@
+baseURL = '/'
+defaultContentLanguage = 'zh-CN'
+title = '安之若命'
+theme = 'PaperMod'
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 10
+[languages]
+  [languages.zh-CN]
+    locale = 'zh-CN'
+    label = '中文'
+    weight = 1
+
+[outputs]
+  home = ['HTML', 'RSS', 'JSON']
+
+[params]
+  description = '旅游、美食与科技的记录：行万里路，尝人间味，玩转科技。'
+  author = '陈刚'
+  DateFormat = '2006-01-02'
+  defaultTheme = 'auto'
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  TocOpen = false
+  comments = false
+
+  [params.profileMode]
+    enabled = true
+    title = '安之若命'
+    subtitle = '行万里路，尝人间味，玩转科技 —— 旅游 · 美食 · 科技'
+    buttons = [
+      { name = '开始阅读', url = 'posts/' },
+      { name = '关于我', url = 'about/' },
+    ]
+
+  [[params.socialIcons]]
+    name = 'github'
+    url = 'https://github.com/cg0515'
+
+[[menu.main]]
+  identifier = 'home'
+  name = '首页'
+  url = '/'
+  weight = 1
+
+[[menu.main]]
+  identifier = 'posts'
+  name = '文章'
+  url = '/posts/'
+  weight = 10
+
+[[menu.main]]
+  identifier = 'categories'
+  name = '分类'
+  url = '/categories/'
+  weight = 20
+
+[[menu.main]]
+  identifier = 'tags'
+  name = '标签'
+  url = '/tags/'
+  weight = 30
+
+[[menu.main]]
+  identifier = 'about'
+  name = '关于'
+  url = '/about/'
+  weight = 40
