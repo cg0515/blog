@@ -1,4 +1,3 @@
-# 安之若命博客 · Decap CMS 管理后台配置
 backend:
   name: github
   repo: cg0515/blog
@@ -7,34 +6,15 @@ backend:
   auth_endpoint: auth
   auth_scope: repo
 
-# 上传的图片存在仓库的 static/images/，发布后可通过 /images/ 访问
 media_folder: "static/images"
 public_folder: "/images"
-
-site_url: https://cg0515.github.io/blog/
-display_url: https://cg0515.github.io/blog/
-locale: "zh_Hans"
 
 collections:
   - name: "posts"
     label: "文章"
-    label_singular: "文章"
     folder: "content/posts"
     create: true
     slug: "{{slug}}"
-    extension: "md"
-    format: "yaml-frontmatter"
-    editor:
-      preview: true
     fields:
       - { label: "标题", name: "title", widget: "string" }
-      - { label: "发布日期", name: "date", widget: "datetime", format: "YYYY-MM-DDTHH:mm:ss+08:00" }
-      - { label: "分类", name: "categories", widget: "list", default: ["美食"] }
-      - { label: "标签", name: "tags", widget: "list", default: [] }
-      - { label: "摘要", name: "description", widget: "text", required: false }
-      - { label: "封面图", name: "cover", widget: "object", required: false, fields: [
-          { label: "图片", name: "image", widget: "image" },
-          { label: "说明", name: "alt", widget: "string", required: false },
-          { label: "相对路径", name: "relative", widget: "boolean", default: false, required: false }
-        ] }
       - { label: "正文", name: "body", widget: "markdown" }
