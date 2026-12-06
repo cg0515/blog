@@ -3,8 +3,7 @@ backend:
   name: github
   repo: cg0515/blog
   branch: main
-  base_url: https://api.netlify.com
-  auth_endpoint: auth
+  site_domain: starlit-dango-121642.netlify.app
   auth_scope: repo
 
 # 上传的图片存在仓库的 static/images/，发布后可通过 /images/ 访问
