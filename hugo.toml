@@ -33,6 +33,8 @@ enableRobotsTXT = true
     enabled = true
     title = '安之若命'
     subtitle = '行万里路，尝人间味，玩转科技 —— 旅游 · 美食 · 科技'
+    imageUrl = '/images/home-street-food.jpg'
+    imageTitle = '人间烟火'
     buttons = [
       { name = '开始阅读', url = 'posts/' },
       { name = '关于我', url = 'about/' },
