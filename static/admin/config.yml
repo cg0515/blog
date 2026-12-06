@@ -13,7 +13,7 @@ public_folder: "/images"
 
 site_url: https://cg0515.github.io/blog/
 display_url: https://cg0515.github.io/blog/
-locale: "zh_CN"
+locale: "zh_Hans"
 
 collections:
   - name: "posts"
@@ -28,7 +28,7 @@ collections:
       preview: true
     fields:
       - { label: "标题", name: "title", widget: "string" }
-      - { label: "发布日期", name: "date", widget: "datetime", default: "", date_format: "YYYY-MM-DDTHH:mm:ss+08:00", time_format: false, format: "YYYY-MM-DDTHH:mm:ss+08:00" }
+      - { label: "发布日期", name: "date", widget: "datetime", format: "YYYY-MM-DDTHH:mm:ss+08:00" }
       - { label: "分类", name: "categories", widget: "list", default: ["美食"] }
       - { label: "标签", name: "tags", widget: "list", default: [] }
       - { label: "摘要", name: "description", widget: "text", required: false }
