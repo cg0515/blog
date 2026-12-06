@@ -1,0 +1,138 @@
+/* 安之若命 — 自定义样式：暖纸底色 + 朱红点缀 + 衬线标题 */
+
+:root {
+    --theme: rgb(250, 248, 243);
+    --entry: rgb(255, 255, 255);
+    --primary: rgb(35, 32, 28);
+    --secondary: rgb(110, 102, 92);
+    --tertiary: rgb(214, 206, 194);
+    --content: rgb(48, 44, 38);
+    --code-bg: rgb(243, 240, 234);
+    --border: rgb(232, 226, 216);
+    --accent: rgb(176, 58, 46);
+    --accent-light: rgb(192, 90, 76);
+}
+
+:root[data-theme="dark"] {
+    --theme: rgb(28, 26, 24);
+    --entry: rgb(38, 35, 32);
+    --primary: rgb(232, 226, 216);
+    --secondary: rgb(168, 158, 146);
+    --tertiary: rgb(72, 66, 60);
+    --content: rgb(214, 208, 198);
+    --code-bg: rgb(48, 44, 40);
+    --border: rgb(58, 53, 48);
+    --accent: rgb(214, 110, 94);
+    --accent-light: rgb(228, 138, 122);
+}
+
+/* 标题用衬线字体，更有书卷气 */
+h1, h2, h3, h4, h5, h6,
+.post-title, .entry-header h2, .profile_inner h1 {
+    font-family: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+    letter-spacing: 0.02em;
+}
+
+/* 首页大标题加粗、加一点朱红下划线装饰 */
+.profile_inner h1 {
+    font-size: 2.4rem;
+    font-weight: 700;
+}
+
+.profile_inner h1::after {
+    content: "";
+    display: block;
+    width: 56px;
+    height: 3px;
+    background: var(--accent);
+    margin: 14px auto 0;
+    border-radius: 2px;
+}
+
+/* 文章卡片：圆角 + 细边框 + 悬停上浮 */
+.post-entry {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.post-entry:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(60, 45, 30, 0.10);
+    border-color: var(--accent-light);
+}
+
+.post-entry .entry-header h2 {
+    color: var(--primary);
+}
+
+.post-entry:hover .entry-header h2 {
+    color: var(--accent);
+}
+
+/* 按钮：朱红实底 */
+.profile_inner .button, .post-entry .entry-link {
+    border-radius: 999px;
+}
+
+.profile_inner .button {
+    background: var(--accent);
+    color: #fff;
+    border: 1px solid var(--accent);
+    box-shadow: 0 2px 8px rgba(176, 58, 46, 0.25);
+}
+
+.profile_inner .button:hover {
+    background: var(--accent-light);
+    border-color: var(--accent-light);
+}
+
+/* 正文链接：朱红，下划线 */
+.post-content a {
+    color: var(--accent);
+    box-shadow: none;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+}
+
+.post-content a:hover {
+    color: var(--accent-light);
+}
+
+/* 引用块：左侧朱红竖线 + 暖底 */
+.post-content blockquote {
+    border-inline-start: 3px solid var(--accent);
+    background: var(--code-bg);
+    border-radius: 0 8px 8px 0;
+    padding: 12px 18px;
+    margin: 20px 0;
+}
+
+/* 文章内图片：圆角 */
+.post-content img {
+    border-radius: 10px;
+}
+
+/* 顶部导航：当前页高亮 */
+#menu .active {
+    color: var(--accent);
+    border-bottom: 2px solid var(--accent);
+}
+
+/* 标签/分类小 pill */
+.post-tags a, .post-meta .post-tags a {
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    padding: 2px 10px;
+}
+
+.post-tags a:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+/* 页脚分隔线柔和化 */
+.footer {
+    color: var(--secondary);
+}
