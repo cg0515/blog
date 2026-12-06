@@ -6,7 +6,7 @@ categories: ['美食']
 tags: ['兰州拉面', '美食', '面食']
 description: '清晨六点，面馆的灯一亮，一天就开始了。这碗面讲究一清二白三红四绿五黄，吃的是手艺，更是烟火气。'
 cover:
-  image: '/images/lanzhou-noodles.jpg'
+  image: 'images/lanzhou-noodles.jpg'
   alt: ''
   relative: false
 ---

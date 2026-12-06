@@ -6,7 +6,7 @@ categories: ['旅游']
 tags: ['西安', '旅行', '攻略', '陕西']
 description: '从汉中坐高铁一个多小时到西安，两天时间逛古城、吃美食，这篇攻略把路线、吃饭和住宿都讲清楚了。'
 cover:
-  image: '/images/xian.jpg'
+  image: 'images/xian.jpg'
   alt: ''
   relative: false
 ---

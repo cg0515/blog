@@ -6,7 +6,7 @@ categories: ['科技']
 tags: ['Oracle', 'VPS', 'Hysteria2', '免费']
 description: '甲骨文云有一档永久免费的服务器，抢到了就能零成本搭自己的代理节点。这篇把思路和坑讲清楚，新手也能看懂。'
 cover:
-  image: '/images/oracle-vps.jpg'
+  image: 'images/oracle-vps.jpg'
   alt: ''
   relative: false
 ---
