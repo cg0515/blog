@@ -136,3 +136,10 @@ h1, h2, h3, h4, h5, h6,
 .footer {
     color: var(--secondary);
 }
+
+/* 修复主页栏目打开时跳一下：预留滚动条/导航/头像尺寸，避免加载后重排 */
+html { scrollbar-gutter: stable; }
+.header-nav { min-height: var(--header-height); align-items: center; }
+#menu { flex-wrap: nowrap; }
+.profile img { width: 150px; height: 150px; object-fit: cover; }
+.profile_inner { min-height: 320px; justify-content: center; }
