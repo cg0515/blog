@@ -1,6 +1,6 @@
 ---
 title: 'Why a Man with Five Self-Built Nodes Still Wants One Small European NAT Box'
-date: 2026-12-15T16:40:00+08:00
+date: 2026-12-15T16:20:00+08:00
 draft: false
 categories: ['科技']
 tags: ['natbox', 'VPS', 'Hysteria2', 'NAT']
