@@ -13,10 +13,7 @@ cover:
 
 梵净山坐落于贵州省铜仁市境内，是武陵山脉的最高峰，也是中国著名的佛教名山与世界自然遗产地。它得名于“梵天净土”，自古以来便以雄奇险峻的山水风光和深厚绵长的人文底蕴闻名遐迩，素有“天下众名岳之宗”的美誉。
 
-<video controls preload="metadata" poster="https://cg.kk5.uk/videos/fanjingshan-cover.jpg" style="width:100%;border-radius:12px;">
-  <source src="https://cg.kk5.uk/videos/fanjingshan.mp4" type="video/mp4">
-  您的浏览器不支持视频播放，请直接打开视频链接观看。
-</video>
+{{< video src="https://cg.kk5.uk/videos/fanjingshan.mp4" poster="https://cg.kk5.uk/videos/fanjingshan-cover.jpg" >}}
 
 *视频：梵净山 · 五秒一镜，配音解说（约2分25秒）。画面为 AI 生成，配音为真人录制。*
 
