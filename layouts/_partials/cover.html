@@ -3,6 +3,7 @@
 <figure class="entry-cover">
     {{- $loading := cond $.IsSingle "eager" "lazy" }}
     {{- $addLink := (and site.Params.cover.linkFullImages $.IsSingle) }}
+    {{- $entryLink := (not $.IsSingle) }}
     {{- $prod := (hugo.IsProduction | or (eq site.Params.env "production")) }}
     {{- $alt := (.Params.cover.alt | default .Params.cover.caption | plainify) }}
     {{- $responsiveImages := (.Params.cover.responsiveImages | default site.Params.cover.responsiveImages) | default true }}
@@ -24,6 +25,8 @@
 
     {{- if $addLink }}
         <a href="{{ $imgdl }}" target="_blank" rel="noopener noreferrer">
+    {{- else if $entryLink }}
+        <a class="entry-cover-link" href="{{ .RelPermalink }}" title="点封面进入文章" aria-label="点封面进入：{{ .Title | plainify }}">
     {{- end }}
 
     {{- if $cover -}}
@@ -48,7 +51,7 @@
         <img loading="{{ $loading }}" src="{{ $imgdl }}" alt="{{ $alt }}">
     {{- end }}
 
-    {{- if $addLink }}
+    {{- if or $addLink $entryLink }}
         </a>
     {{- end -}}
 
