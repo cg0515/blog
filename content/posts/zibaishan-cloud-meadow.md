@@ -6,13 +6,13 @@ tags: ["紫柏山", "陕西", "汉中", "留坝", "空中草原"]
 categories: ["旅游"]
 description: "紫柏山位于陕西汉中留坝县，秦岭南麓。两万多亩亚高山草甸铺展山巅，天坦群星罗棋布，张良归隐于此，云海草甸之间藏着一座空中草原。"
 cover:
-  image: https://cg.kk5.uk/videos/zibaishan-cover.jpg
+  image: https://cg.kk5.uk/videos/zibaishan-cover-20261227.jpg
   alt: "陕西留坝紫柏山破晓云海，山脊草甸金边初现"
   relative: false
   hiddenInSingle: true
 ---
 
-{{< video src="https://cg.kk5.uk/videos/zibaishan.mp4" poster="https://cg.kk5.uk/videos/zibaishan-cover.jpg" >}}
+{{< video src="https://cg.kk5.uk/videos/zibaishan-voice-20261227.mp4" poster="https://cg.kk5.uk/videos/zibaishan-cover-20261227.jpg" >}}
 
 *视频：紫柏山 · 六秒一镜，配音解说（约3分钟）。画面为 AI 生成。*
 
