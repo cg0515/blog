@@ -6,13 +6,13 @@ tags: ["太白山", "秦岭", "陕西", "拔仙台", "山岳解说"]
 categories: ["旅游"]
 description: "太白山主峰拔仙台海拔3771.2米，是秦岭最高峰、青藏高原以东大陆第一高峰。太白积雪六月天、大爷海、第四纪冰川石海，一山藏四季。"
 cover:
-  image: https://i.ytimg.com/vi/U_S4tC6qS4Y/maxresdefault.jpg
+  image: https://cg.kk5.uk/videos/taibaishan-cover-20261227.jpg
   alt: "秦岭之巅太白山云海雪峰"
   relative: false
   hiddenInSingle: true
 ---
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;"><iframe src="https://www.youtube.com/embed/U_S4tC6qS4Y" title="秦岭太白山定版解说视频" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen loading="lazy"></iframe></div>
+{{< video src="https://cg.kk5.uk/videos/taibaishan-voice-20261227.mp4" poster="https://cg.kk5.uk/videos/taibaishan-cover-20261227.jpg" >}}
 
 *视频：秦岭太白山定版解说（约6分钟，配音解说，中英双排字幕）。部分画面为示意素材，画面含 AI 生成内容。*
 
