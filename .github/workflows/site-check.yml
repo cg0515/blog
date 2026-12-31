@@ -1,0 +1,42 @@
+name: Site check
+
+on:
+  schedule:
+    # Daily at 09:17 Asia/Shanghai (01:17 UTC)
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Check blog and mirror
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check status code and title (read-only)
+        shell: bash
+        run: |
+          set -u
+          fail=0
+          echo "| Site | URL | Status | Title |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| --- | --- | --- | --- |" >> "$GITHUB_STEP_SUMMARY"
+          check() {
+            label="$1"
+            url="$2"
+            body="$(mktemp)"
+            code="$(curl --silent --show-error --location --max-time 30 --retry 2 --output "$body" --write-out '%{http_code}' "$url" || echo 000)"
+            title="$(tr '\n' ' ' < "$body" | sed -n 's/.*<title[^>]*>\([^<]*\)<\/title>.*/\1/p' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//' | head -c 200)"
+            [ -n "$title" ] || title="(no title found)"
+            echo "$label $url -> HTTP $code, title: $title"
+            echo "| $label | $url | $code | $title |" >> "$GITHUB_STEP_SUMMARY"
+            if [ "$code" != "200" ] || [ "$title" = "(no title found)" ]; then
+              echo "::error::$label check failed: HTTP $code, title: $title"
+              fail=1
+            fi
+            rm -f "$body"
+          }
+          check "Main" "https://cg0515.github.io/blog/"
+          check "Mirror" "https://azrm.ccwu.cc/"
+          exit "$fail"
